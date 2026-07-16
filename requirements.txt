@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+moviepy
+edge-tts
+ddgs
+pillow
+requests
